@@ -35,7 +35,7 @@ export default function WhoIAm() {
                 I build like a developer, think like a product teammate.
             </h2>
             <p className="text-base md:text-lg leading-relaxed z-[2] text-justify">
-                I&#39;m a Full-Stack Developer based in Stockholm, building production web and mobile applications with React, Next.js, TypeScript, and React Native. At Data Forte AB, I develop logistics dashboards and cross-platform fleet and delivery interfaces. I also work part-time at Boldwealth on Next.js architecture and multilingual SEO. My background in education brings clear communication, empathy, and a focus on the people using what I build.
+                I&#39;m a Full-Stack Developer based in Stockholm, building production web and mobile applications with React, Next.js, TypeScript, and React Native. I work part-time at Boldwealth on a bilingual financial services website, Next.js architecture, and localized SEO. I also develop independent products from requirements and interface implementation through backend integration and publishing. My background in education brings clear communication, empathy, and a focus on the people using what I build.
             </p>
             <div className={styles.strengthGrid}>
               {strengths.map((strength) => (

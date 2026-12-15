@@ -20,7 +20,7 @@ export default function Footer() {
               <FontAwesomeIcon icon={faEnvelope} className={styles.actionIcon} />
               Email me
             </a>
-            <a href="/assets/Bedir-Gocmez-CV.pdf" download>
+            <a href="/assets/Bedir_Gocmez_CV.pdf" download>
               <FontAwesomeIcon icon={faFileArrowDown} className={styles.actionIcon} />
               Download CV
             </a>

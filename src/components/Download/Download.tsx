@@ -6,7 +6,7 @@ import styles from './Download.module.css';
 const Download = () => {
   return (
     <a
-    href="/assets/Bedir-Gocmez-CV.pdf"
+    href="/assets/Bedir_Gocmez_CV.pdf"
     download
     className={`${styles.download} flex items-center dark:text-white`}
     >

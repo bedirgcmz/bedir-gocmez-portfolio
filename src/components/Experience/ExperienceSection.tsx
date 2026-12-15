@@ -13,22 +13,11 @@ const ExperienceSection: React.FC = () => {
     <div className="grid lg:flex lg:flex-row relative justify-center items-start gap-10 w-full min-w-0 max-xxs:ps-[55px] sm:ps-[62px] ps-[70px] md:ps-[110px]">
         {/* Left Cards */}
         <div className="contents lg:flex lg:flex-col lg:gap-36 lg:items-end lg:flex-1 lg:w-[380px] lg:min-w-0">
-          <ExperienceCard
-          className="order-1"
-          company="Data Forte AB · Stockholm"
-          role="Fullstack Developer (Consultant)"
-          description="Build React and TypeScript logistics dashboards with React Query and Redux Toolkit, React Native/Expo fleet interfaces with offline and location-based workflows, and reusable Tailwind components."
-          date="Aug 2025 – Present"
-          iconClass="fa-solid fa-building"
-          direction="left"
-          delay={0.4}
-          />
-        
         <ExperienceCard
-            className="order-3"
+            className="order-2"
             company="Custellence · Stockholm"
             role="Frontend Developer Intern (LIA)"
-            description="Built production B2B features with React, TypeScript, Material UI, AngularJS, and Vue.js. Integrated an AI-powered content generator while maintaining WCAG accessibility standards."
+            description="Contributed to more than 10 production features and improvements for a B2B customer journey mapping platform using React, TypeScript, Material UI, Vue.js, and AngularJS. Integrated an AI-powered content generator with the OpenAI API and collaborated with designers and backend developers on accessible interfaces and reusable components."
             date="Jan 2025 – Jul 2025"
             iconClass="fa-solid fa-building"
             direction="right"
@@ -45,7 +34,7 @@ const ExperienceSection: React.FC = () => {
             className="order-2"
             company="Boldwealth · Remote, Atlanta"
             role="Frontend Developer (Part-time)"
-            description="Refactor Next.js 15 architecture with Server Components, modular client/server structures, and reusable layouts. Implement dynamic metadata and EN/TR SEO and Open Graph strategies."
+            description="Develop and maintain a bilingual financial services website using Next.js, React, and TypeScript. Refactored the site with Server Components, modular layouts, and localized SEO metadata; worked on Zoho API integration. Deployed the updated website to Vercel, configured the custom domain, and set up Google Tag Manager."
             date="Jun 2025 – Present"
             iconClass="fa-solid fa-building"
             direction="right"
@@ -53,11 +42,11 @@ const ExperienceSection: React.FC = () => {
             />
 
         <ExperienceCard
-            className="order-4"
+            className="order-3"
             company="Freelance · Stockholm"
             role="Frontend Developer (Freelancer)"
-            description="Built and launched Parlio, a seven-language React Native app with subscriptions, offline functionality, and Supabase. Delivered Yormio, SkyEducation, SimpleTask, and Parkingtime."
-            date="Sep 2022 – Aug 2026"
+            description="Develop independent web and mobile products, including Parlio, Yormio, SimpleTask, SkyEducation, RoseTravel, SkyTake, and ParkingTime, as well as a personal developer portfolio. Focus on independent product development since completing Futuregames and LIA in July 2025, alongside ongoing part-time frontend work. Manage product development from requirements and UI implementation to backend integration, testing, publishing, and maintenance."
+            date="Sep 2022 – Present"
             iconClass="fa-solid fa-building"
             direction="left"
             delay={0.2}
