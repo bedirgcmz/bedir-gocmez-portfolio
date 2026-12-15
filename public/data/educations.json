@@ -2,25 +2,34 @@
   {
     "id": 1,
     "icon": "faCode",
-    "title": "Frontend / App Developer Program",
+    "title": "Frontend and Cross-Platform Mobile Development",
     "company": "Futuregames · Sweden",
-    "description": "Frontend and app development, 2023–2025.",
+    "description": [
+      "Frontend and cross-platform mobile development using React, TypeScript, React Native and modern development tools.",
+      "Agile teamwork, API integration, accessibility and software testing, including a six-month industry internship (LIA)."
+    ],
     "date": "2023 – 2025"
   },
   {
     "id": 2,
     "icon": "faLaptopCode",
-    "title": "Fullstack Web Developer",
+    "title": "Full-Stack Web Development",
     "company": "HiCoders · Switzerland",
-    "description": "Fullstack web development, 2021–2022.",
+    "description": [
+      "Full-stack web development with JavaScript, React, Node.js, Express.js and databases.",
+      "REST API development, frontend-backend integration and end-to-end project development."
+    ],
     "date": "2021 – 2022"
   },
   {
     "id": 3,
     "icon": "faPersonChalkboard",
-    "title": "Primary Education (BA & MA)",
+    "title": "Bachelor's & Master's Degrees in Education",
     "company": "Çanakkale Onsekiz Mart University · Turkey",
-    "description": "Bachelor’s and master’s degrees in Primary Education.",
+    "description": [
+      "Academic studies in education, pedagogy and research methods.",
+      "Developed analytical thinking, communication, planning and problem-solving skills."
+    ],
     "date": "2007 – 2016"
   }
 ]

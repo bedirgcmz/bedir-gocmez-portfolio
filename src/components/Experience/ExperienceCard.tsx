@@ -7,7 +7,7 @@ interface ExperienceCardProps {
   className?: string;
   company: string;
   role: string;
-  description: string;
+  description: string[];
   date: string;
   iconClass?: string;
   direction?: "left" | "right";
@@ -52,9 +52,11 @@ const ExperienceCard: React.FC<ExperienceCardProps> = ({
         {iconClass && <i className={`${iconClass}`} aria-hidden="true" />}
         <span>{company}</span>
       </header>
-      <div className="px-4 py-3 bg-white text-gray-600 min-h-[185px]">
+      <div className="px-4 py-3 bg-white text-gray-600">
         <h3 className="font-bold text-lg flex items-center gap-2 max-xs:text-[16px]">{role}</h3>
-        <p className="text-sm mt-2 max-xs:text-[12px]">{description}</p>
+        <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-snug max-xs:text-[12px]">
+          {description.map((item) => <li key={item}>{item}</li>)}
+        </ul>
       </div>
       <footer className="bg-[var(--color-hover)] text-white text-sm py-1 px-2 text-center rounded-b-md font-semibold">
         {date}

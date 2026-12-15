@@ -5,7 +5,7 @@ export interface Education {
     icon: EducationIconKey;
     title: string;
     company: string;
-    description: string;
+    description: string[];
     date: string;
   }
-  
+

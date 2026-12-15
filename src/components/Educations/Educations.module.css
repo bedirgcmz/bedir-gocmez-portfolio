@@ -10,7 +10,7 @@
   }
 
   .card {
-    @apply flex items-start gap-4 w-[350px] max-xs:w-[300px] md:w-[420px] h-[200px] relative bg-white dark:bg-zinc-800 p-4 rounded-lg shadow-lg;
+    @apply flex items-start gap-4 w-[350px] max-xs:w-[300px] md:w-[420px] min-h-[200px] relative bg-white dark:bg-zinc-800 p-4 rounded-lg shadow-lg;
     transition: box-shadow 0.3s ease-in-out;
   }
 
@@ -40,9 +40,10 @@
     line-height: 52px;
   }
   .content {
-    @apply flex flex-col h-full justify-between items-start;
+    @apply flex flex-col min-h-[168px] justify-between items-start w-full;
     div {
         z-index: 2;
+        padding: 0.25rem 0 0 2.5rem;
     }
   }
   .title {
@@ -53,7 +54,7 @@
     @apply text-sm text-gray-500 dark:text-gray-300;
   }
   .desc {
-    @apply mt-2 text-sm text-gray-500 dark:text-gray-600;
+    @apply mt-2 list-disc pl-4 space-y-1 text-sm leading-snug text-gray-500 dark:text-gray-300;
   }
   .date {
     @apply mt-1 text-xs text-[var(--color-active-darker)];
@@ -62,7 +63,7 @@
     @apply flex flex-col max-w-[1200px] m-auto md:flex-row flex-wrap gap-6 md:gap-8 items-center justify-center;
   }
   .skeletonCard {
-    @apply flex items-start gap-4 w-[420px] h-[200px] relative bg-white dark:bg-zinc-800 p-4 rounded-lg shadow-lg;
+    @apply flex items-start gap-4 w-[420px] min-h-[200px] relative bg-white dark:bg-zinc-800 p-4 rounded-lg shadow-lg;
     background: linear-gradient(90deg, #ccc 25%, #e0e0e0 50%, #ccc 75%);
     background-size: 200% 100%;
     animation: shimmer 1.2s infinite;
@@ -75,4 +76,4 @@
       background-position: -200% 0;
     }
   }
-  
+

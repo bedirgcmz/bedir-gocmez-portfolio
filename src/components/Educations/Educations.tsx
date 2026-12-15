@@ -88,7 +88,9 @@ export default function Educations() {
                 <div>
                     <h3 className={styles.title}>{edu.title}</h3>
                     <p className={styles.company}>{edu.company}</p>
-                    <p className={styles.desc}>{edu.description}</p>
+                    <ul className={styles.desc}>
+                      {edu.description.map((item) => <li key={item}>{item}</li>)}
+                    </ul>
                 </div>
                 <p className={styles.date}>{edu.date}</p>
               </div>

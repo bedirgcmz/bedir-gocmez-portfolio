@@ -7,7 +7,7 @@ import { faCaretRight } from "@fortawesome/free-solid-svg-icons";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-const milestones = ["Aug 2025", "Jun 2025", "Jan 2025", "Sep 2022"];
+const milestones = ["Jun 2025", "Jan 2025", "Sep 2022"];
 
 const Timeline: React.FC = () => {
   const wrapperRef = useRef<HTMLDivElement | null>(null);
@@ -72,7 +72,6 @@ const Timeline: React.FC = () => {
         <FontAwesomeIcon icon={faCaretRight} className={`absolute ${styles.arrow} ${styles.arrow1}`} />
         <FontAwesomeIcon icon={faCaretRight} className={`absolute ${styles.arrow} ${styles.arrow2}`} />
         <FontAwesomeIcon icon={faCaretRight} className={`absolute ${styles.arrow} ${styles.arrow3}`} />
-        <FontAwesomeIcon icon={faCaretRight} className={`absolute ${styles.arrow} ${styles.arrow4}`} />
       </div>
     </div>
   );
