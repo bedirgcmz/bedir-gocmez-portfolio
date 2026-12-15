@@ -1,16 +1,18 @@
-import { cookies } from 'next/headers';
+
 import type { Metadata } from "next";
 import "./globals.css";
 import { ThemeProvider } from '@/context/ThemeContext'
 import 'react-toastify/dist/ReactToastify.css';
 import { Inter, Space_Grotesk } from 'next/font/google';
+import SmoothScroll from "@/components/SmoothScroll";
+import ScrollProgress from "@/components/ScrollProgress";
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-space' });
 
 export const metadata: Metadata = {
   title: "Bedir Gocmez",
-  description: "Bedir Gocmez's frontend portfolio with React, Next.js, and TypeScript. Scoring 98 in both accessibility and performance. Always open to new opportunities in web development."
+  description: "Bedir Gocmez, Full-Stack Developer in Stockholm. Production web and mobile applications with React, Next.js, TypeScript, React Native, and accessible UI."
 };
 
 export default async function RootLayout({
@@ -18,11 +20,15 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const cookieStore = cookies();
-  const theme = (await cookieStore).get('theme-bdr-portfolio')?.value as 'light' | 'dark' || 'dark';
+  const theme = 'dark';
 
   return (
-    <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable}`}>
+    <html
+      lang="en"
+      className={`${inter.variable} ${spaceGrotesk.variable} ${theme}`}
+      data-theme={theme}
+      suppressHydrationWarning
+    >
       <head>
         <script
           dangerouslySetInnerHTML={{
@@ -40,7 +46,10 @@ export default async function RootLayout({
         ></script>
       </head>
       <body className='pt-[70px]'>
+        <div className="ambient-glow" aria-hidden="true" />
         <ThemeProvider serverTheme={theme}>
+          <ScrollProgress />
+          <SmoothScroll />
           {children}
         </ThemeProvider>
       </body>
