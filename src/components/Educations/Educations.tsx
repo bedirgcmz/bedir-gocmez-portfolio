@@ -11,7 +11,11 @@ import {
   faPersonChalkboard,
   faPersonWalkingArrowRight,
 } from '@fortawesome/free-solid-svg-icons';
-import { Education, EducationIconKey } from '@/types/education';
+import {
+  Education,
+  EducationIconKey,
+  normalizeEducationData,
+} from '@/types/education';
 
 const iconMap: Record<EducationIconKey, IconDefinition> = {
   faCode,
@@ -26,11 +30,13 @@ export default function Educations() {
 
   useEffect(() => {
     fetch('/data/educations.json')
-      .then((res) => res.json())
-      .then((data) => {
-        setData(data);
-        setLoading(false);
-      });
+      .then((res) => {
+        if (!res.ok) throw new Error('Failed to load education data');
+        return res.json() as Promise<unknown>;
+      })
+      .then((data) => setData(normalizeEducationData(data)))
+      .catch(() => setData([]))
+      .finally(() => setLoading(false));
   }, []);
 
   const tiltVariants = {
